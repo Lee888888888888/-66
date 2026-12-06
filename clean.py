@@ -10,6 +10,7 @@ URLS = [
     "https://bestcf.pages.dev/s5gy/tw.txt",
     "https://bestcf.pages.dev/tiancheng2/tw.txt",
     "https://bestcf.pages.dev/uouin/all.txt"
+    “https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Export/Clash/GLOBAL/BLACK_SS%2BAll_RUS_clash_global.yaml”
 ]
 
 # 国家/地区关键词映射表（支持全称、简写、中文以及单字母兜底）
